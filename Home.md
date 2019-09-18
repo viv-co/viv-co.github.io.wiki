@@ -1,6 +1,25 @@
-*## test
-Welcome to the viv-co.github.io wiki!
-* 建立sketchup 模型
+## test
+# 科展工作進度安排!
+* 目前網頁只有先放上圖測試https://viv-co.github.io/
+* 建立sketchup 模型(本週六前完成)
+* 週日完成硬體(按圖作業)
+* 下週程式網頁控制單元(只要會寫c#就可基本html標準和vue基本就可作業,己研發不用javascript就可寫網頁且和html相容)
+* 下週寫server c#
+* 下下週程式硬體(還在研究中)
+### ---------------------------------------------------------
+## 為什麼要用Github 加 c# 做科展
+* 免費.
+* 所有工程人員公司行業等,己成為多人協作標準
+* 本報告不是傳統ftp,有所有報告的版本控制相關人員可分支合併
+* 缺點所有的專案都是opensource 但也可自己建立github私有
+* javascript 缺點.寫的快樂.維護很不苦
+* c# 微軟的語言.有全世界最強的程式編輯器 visualstudio 2019(5G) 和 visualstudio code(200MB)都免費且內建github視覺化作業
+* c# 寫網頁等自動提示所有變數,還有比如設定A1變數 要改為A2 只要按下改名所有有參考到前後台一次改完,向打錯字說再見
+* 為什不用typescript2javascript 過程我認為不用了解 c# 2 ts 2 js加自動寫檔
+* 為什不用python(c# 可直接轉); go; 其他語言無好的visualstudio支持
+
+### ===========================================================
+#### PS:3d軟轉換時注意事項筆記
 * sketchup 最好的轉換流(skp->blender(slt)->FreeCAD)
-* 為什不用skpkp為mesh 的軟體.會有多的三角面..匯到FreeCAD也無法用
-* 改用FreeCAD...參數建模才是模組化繪圖
+* 為什不用sketchup為mesh 的軟體.會有多的三角面..匯到FreeCAD也無法用要重新建立
+* 未來改用FreeCAD...參數建模才能模組化繪圖
